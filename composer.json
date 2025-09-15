@@ -1,0 +1,46 @@
+{
+  "name": "your-username/whatsapp-stream-encryption",
+  "description": "PSR-7 stream encryption/decryption for WhatsApp media algorithms",
+  "type": "library",
+  "keywords": [
+    "whatsapp",
+    "encryption",
+    "psr-7",
+    "stream",
+    "media"
+  ],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Your Name",
+      "email": "your.email@example.com"
+    }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "psr/http-message": "^1.0",
+    "ext-openssl": "*",
+    "ext-hash": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.0",
+    "guzzlehttp/psr7": "^2.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "WhatsAppStreamEncryption\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "WhatsAppStreamEncryption\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit tests/EncryptionTest.php",
+    "test-all": "phpunit tests/",
+    "test-coverage": "phpunit tests/ --coverage-html coverage"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
